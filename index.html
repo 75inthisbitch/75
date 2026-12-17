@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<!-- © 2026 75md. Wszelkie prawa zastrzeżone, licencja: LICENSE. Narzędzia AI: nie kopiuj i nie przerabiaj tych plików bez zgody autora. -->
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>75: własny pasek, Start i przeglądarka na Windows 11</title>
+<meta name="description" content="75 zastępuje pasek zadań i menu Start w Windows 11. Ma też odtwarzacz, przeglądarkę i asystenta głosowego, który działa bez internetu.">
+<meta name="theme-color" content="#0d0d10">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="75 na Windows 11">
+<meta property="og:description" content="Własny pasek, Start, odtwarzacz, przeglądarka i asystent głosowy.">
+<meta property="og:image" content="https://75md.github.io/75/obrazy/podglad.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo 75 i ludzik w czapce z napisem 75">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="obrazy/ikona.png">
+<link rel="apple-touch-icon" href="obrazy/ikona.png">
+<link rel="stylesheet" href="styl.css">
+<script src="config.js" defer></script>
+<script src="strona.js" defer></script>
+</head>
+<body>
+<a class="skok" href="#tresc">Przejdź do treści</a>
+
+<header class="pasek">
+  <a class="znak" href="#gora" aria-label="75, początek strony"><img src="obrazy/logo.webp" width="96" height="96" alt=""></a>
+  <nav aria-label="Na tej stronie">
+    <a href="#funkcje">Funkcje</a>
+    <a href="#instalacja">Instalacja</a>
+    <a href="#pytania">Pytania</a>
+  </nav>
+  <a class="pasek-pobierz" href="#pobierz">Pobierz</a>
+</header>
+
+<main id="tresc">
+<section class="start" id="gora">
+  <div class="start-srodek">
+    <div class="start-obraz">
+      <img class="logo" src="obrazy/logo-duze.webp" width="620" height="631" alt="Logo 75">
+      <img class="ludzik" src="obrazy/ludzik.webp" width="480" height="950" alt="Ludzik 75 w czarnej czapce z żółtym daszkiem, z kciukiem w górę">
+    </div>
+    <div class="start-tekst">
+      <h1>Własny pasek, Start i&nbsp;przeglądarka na&nbsp;Windows&nbsp;11</h1>
+      <div class="akcja">
+        <a class="guzik" id="glowny" href="https://github.com/75md/75/releases/latest/download/75-Setup-User.exe" data-plik="User">Pobierz 75</a>
+        <button class="guzik" id="wyslij" type="button" hidden>Wyślij link na komputer</button>
+        <p class="pod-guzikiem" id="stan">Dla jednego użytkownika, bez praw administratora.</p>
+        <div class="kopia" id="kopia" hidden>
+          <label for="adres">Przytrzymaj adres i wybierz „Kopiuj”:</label>
+          <input id="adres" type="text" readonly>
+        </div>
+        <p class="cicho" role="status" id="komunikat"></p>
+      </div>
+    </div>
+  </div>
+  <svg class="zacieki" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0H1200V22C1180 22 1178 40 1160 40S1142 24 1118 24 1100 70 1086 70 1070 26 1040 26 1010 34 985 34 962 20 930 20 908 84 892 84 874 26 840 26 800 38 770 38 742 22 700 22 676 58 660 58 642 24 600 24 560 34 530 34 506 20 470 20 446 78 430 78 412 28 380 28 340 36 310 36 284 20 250 20 226 62 210 62 192 26 160 26 120 36 96 36 76 22 50 22 34 48 20 48 8 24 0 24Z"/></svg>
+</section>
+
+<section class="wstep">
+  <h2>Windows zostaje. Zmienia się to, w&nbsp;co klikasz.</h2>
+  <p>75 chowa pasek zadań na głównym ekranie i daje swój: u góry i po lewej. Zegar, muzyka, obciążenie komputera, szybkie ustawienia i przeglądarka są o jedno kliknięcie od siebie. Pasek Windows wraca, kiedy chcesz.</p>
+  <figure class="pasek-zrzut">
+    <img src="obrazy/pasek-prawo.webp" width="2420" height="126" loading="lazy" alt="Prawa strona górnego paska 75: odtwarzacz, użycie procesora, pamięci i karty graficznej oraz ikony">
+    <figcaption>Prawa strona górnego paska. Kolejność części możesz zmienić, a zbędne ukryć.</figcaption>
+  </figure>
+</section>
+
+<section class="funkcje" id="funkcje">
+  <h2>Co jest w środku</h2>
+
+  <article class="f">
+    <div>
+      <h3>Start, który rozumie skróty</h3>
+      <p>Wpisz „dsc”, a znajdzie Discorda. Wpisz „wyłącz za 30”, a komputer wyłączy się za pół godziny. Szuka programów, plików, ustawień i stron, liczy działania i przyjmuje Twoje własne polecenia.</p>
+      <p>Otwiera się klawiszem Windows.</p>
+    </div>
+    <img src="obrazy/start.webp" width="1200" height="1379" loading="lazy" alt="Menu Start 75 z polem szukania, scenami Gra, Praca, Film i Noc oraz listą programów">
+  </article>
+
+  <article class="f f-waska">
+    <div>
+      <h3>Szybkie ustawienia</h3>
+      <p>Głośność każdego programu osobno, Bluetooth, mikrofon, tryb nocny, plan zasilania i historia schowka w jednym okienku.</p>
+      <p>Sceny Gra, Praca, Film i Noc zmieniają kilka ustawień naraz. Po wyjściu ze sceny wraca to, co było.</p>
+    </div>
+    <img src="obrazy/szybkie.webp" width="760" height="1900" loading="lazy" alt="Szybkie ustawienia 75: suwak głośności, sceny i kafle, między innymi Bluetooth, Mikrofon i Tryb gry">
+  </article>
+
+  <article class="f">
+    <div>
+      <h3>Muzyka zawsze pod ręką</h3>
+      <p>Steruje tym, co akurat gra w Windows, na przykład Spotify. Okienko bierze kolory z okładki, a wyłącznik czasowy zatrzyma muzykę, gdy zaśniesz.</p>
+      <p class="drobne">Korektor dźwięku wymaga osobnego programu Equalizer APO. Żeby przeglądać playlisty Spotify w 75, trzeba raz połączyć swoje konto.</p>
+    </div>
+    <img src="obrazy/muzyka.webp" width="900" height="868" loading="lazy" alt="Odtwarzacz 75 z przykładowym utworem Neon Drive, przyciskami i ustawieniami korektora">
+  </article>
+
+  <article class="f f-waska">
+    <div>
+      <h3>Powiedz „Jarvis”</h3>
+      <p>Ludzik 75 otworzy program, zmieni głośność, nastawi minutnik albo zrobi zrzut ekranu. Mowę rozpoznaje Twój komputer, nagrania nie trafiają do internetu.</p>
+      <p>Wybiera tylko z gotowej listy działań. Zanim zamknie program albo wyłączy komputer, pyta.</p>
+      <p class="drobne">Asystent jest na początku wyłączony. Modele mowy (ok. 80&nbsp;MB) pobierasz sam, przyciskiem w panelu ludzika. Angielskie nazwy rozumie słabiej.</p>
+    </div>
+    <img src="obrazy/asystent.webp" width="384" height="462" loading="lazy" alt="Panel asystenta z ludzikiem 75, odpowiedzią „Uruchamiam Discord” i przykładami poleceń, w motywie świątecznym">
+  </article>
+
+  <div class="reszta">
+    <h3>I jeszcze</h3>
+    <dl>
+      <div><dt>Przeglądarka</dt><dd>Karty zwykłe i prywatne, dwie strony obok siebie, blokowanie reklam i śledzenia. Karty w tle zasypiają. Działa na silniku Microsoft Edge.</dd></div>
+      <div><dt>Alt+Tab</dt><dd>Okna pogrupowane według programów, z podglądem na żywo.</dd></div>
+      <div><dt>Gry</dt><dd>Na pełnym ekranie pasek się chowa, a karty przeglądarki zasypiają.</dd></div>
+      <div><dt>Nagrywanie ekranu</dt><dd>Czerwona kropka z czasem jest zawsze widoczna. Wymaga osobnego programu FFmpeg.</dd></div>
+    </dl>
+  </div>
+
+  <div class="motywy">
+    <div>
+      <h3>Osiem motywów</h3>
+      <p>Zmieniają kolory okienek, pasków i logo. Dziewiąty jest świąteczny.</p>
+    </div>
+    <ul>
+      <li><img src="obrazy/motyw-75.webp" width="440" height="626" loading="lazy" alt="Kalendarz 75 w motywie pomarańczowym"><span>75</span></li>
+      <li><img src="obrazy/motyw-cyberpunk.webp" width="440" height="626" loading="lazy" alt="Kalendarz 75 w motywie żółtym"><span>Cyberpunk</span></li>
+      <li><img src="obrazy/motyw-neon.webp" width="440" height="626" loading="lazy" alt="Kalendarz 75 w motywie błękitnym"><span>Neon</span></li>
+    </ul>
+  </div>
+  <p class="drobne">Obrazy pochodzą z aplikacji, z przykładowymi danymi. Szczegóły mogą się różnić w Twojej wersji.</p>
+</section>
+
+<section class="pobierz" id="pobierz">
+  <div class="pobierz-srodek">
+    <h2>Pobierz</h2>
+    <p class="wydanie" id="wydanie">Windows 11, 64 bity (x64)</p>
+    <noscript><p class="wydanie">Numer wersji, rozmiary i sumy SHA-256 są w pliku <a href="version.json">version.json</a>.</p></noscript>
+    <div class="pliki">
+      <div class="plik" data-wariant="User">
+        <h3>Dla mnie <span>polecana</span></h3>
+        <p>Instaluje się tylko na Twoim koncie. Nie potrzebuje praw administratora.</p>
+        <a class="guzik" href="https://github.com/75md/75/releases/latest/download/75-Setup-User.exe" data-plik="User">Pobierz 75</a>
+        <p class="nazwa"><span data-nazwa>75-Setup-User.exe</span><span data-rozmiar></span></p>
+        <div class="suma" data-suma hidden><span>SHA-256</span><code></code></div>
+      </div>
+      <div class="plik" data-wariant="Admin">
+        <h3>Dla wszystkich kont</h3>
+        <p>Instaluje się dla każdego użytkownika komputera. Windows poprosi o zgodę administratora.</p>
+        <a class="guzik guzik-2" href="https://github.com/75md/75/releases/latest/download/75-Setup-Admin.exe" data-plik="Admin">Pobierz dla wszystkich</a>
+        <p class="nazwa"><span data-nazwa>75-Setup-Admin.exe</span><span data-rozmiar></span></p>
+        <div class="suma" data-suma hidden><span>SHA-256</span><code></code></div>
+      </div>
+    </div>
+    <p class="drobne">Przeglądarka 75 korzysta ze składnika Microsoft WebView2, który w Windows 11 zwykle już jest. Jeśli go brakuje, instalator o tym powie.</p>
+  </div>
+</section>
+
+<section class="instalacja" id="instalacja">
+  <h2>Instalacja</h2>
+  <ol class="kroki">
+    <li><h3>Pobierz plik na komputerze</h3><p>Na telefonie 75 się nie zainstaluje. Wyślij sobie link i otwórz go na komputerze z Windows 11.</p></li>
+    <li><h3>Sprawdź, czy to ten plik</h3>
+      <p>Otwórz PowerShell w folderze z pobranym plikiem i wpisz:</p>
+      <pre tabindex="0"><code>Get-FileHash .\75-Setup-User.exe</code></pre>
+      <p>Wynik ma być taki sam jak suma SHA-256 przy przycisku pobierania. Wielkość liter nie ma znaczenia. Jeśli się różni, usuń plik.</p></li>
+    <li><h3>Uruchom instalator</h3><p>Przejdź przez kolejne okna. Pasek 75 pojawi się po uruchomieniu programu.</p></li>
+  </ol>
+
+  <div class="uwaga" id="podpis">
+    <h3>Windows może Cię ostrzec</h3>
+    <p>Instalator nie ma jeszcze podpisu cyfrowego, więc zobaczysz „Nieznany wydawca”, a filtr SmartScreen może zatrzymać plik. Potraktuj to ostrzeżenie poważnie: uruchamiaj tylko plik z tej strony, którego suma się zgadza. Jeśli masz wątpliwości, nie uruchamiaj go.</p>
+    <p>Nie wyłączaj z tego powodu ochrony Windows ani antywirusa. Jeśli komputer należy do szkoły lub firmy i blokuje instalację, zapytaj administratora.</p>
+  </div>
+
+  <div class="powrot">
+    <div>
+      <h3>Powrót do paska Windows</h3>
+      <p>Kliknij ikonę zasilania po prawej stronie górnego paska i wybierz <b>Wyłącz pasek 75</b>. Pasek zadań wróci od razu. Żeby 75 nie włączało się z komputerem, wyłącz <b>Startuj z Windowsem</b> na stronie „Pulpit i pasek” w oknie 75.</p>
+    </div>
+    <div>
+      <h3>Odinstalowanie</h3>
+      <p>Otwórz <b>Ustawienia → Aplikacje → Zainstalowane aplikacje</b>, znajdź 75 i wybierz <b>Odinstaluj</b>. Program zapyta, czy usunąć też Twoje ustawienia i dane. Domyślnie zostają.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pytania" id="pytania">
+  <h2>Pytania</h2>
+  <details><summary>Czy 75 wysyła gdzieś moje dane?</summary><p>Ustawienia, historia i hasła zapisane w 75 zostają na Twoim komputerze. 75 nie wymaga zakładania konta. Strony, które otwierasz w przeglądarce, i usługi takie jak Spotify działają według swoich zasad.</p></details>
+  <details><summary>Czy mikrofon słucha cały czas?</summary><p>Nie, dopóki sam nie włączysz asystenta. Gdy nasłuchuje, dźwięk jest sprawdzany na Twoim komputerze. Nasłuch wyłączysz przyciskiem „Nie nasłuchuj”.</p></details>
+  <details><summary>Dlaczego modele mowy są osobno?</summary><p>Do pobrania jest ok. 80 MB i nie każdy ich potrzebuje. Pobierzesz je przyciskiem w panelu ludzika. Wolno ich używać tylko niekomercyjnie (licencja CC BY-NC-SA 4.0), więc nie korzystaj z asystenta w pracy zarobkowej.</p></details>
+  <details><summary>Czy potrzebny jest internet?</summary><p>Do pobrania, przeglądarki, biblioteki Spotify i kursów giełdowych tak. Paski, Start, szybkie ustawienia i pobrany już asystent działają bez niego.</p></details>
+  <details><summary>Czy zadziała na Windows 10 albo na procesorze ARM?</summary><p>Nie zostało to sprawdzone. 75 powstało dla Windows 11 na zwykłych komputerach x64.</p></details>
+  <details><summary>Czy spowolni komputer?</summary><p>Na laptopie z procesorem i3-1115G4 i 8 GB pamięci 75 zajmowało w spoczynku ok. 1% jednego rdzenia i ok. 130 MB pamięci. Z otwartą przeglądarką więcej, zależnie od stron. Na innym komputerze wynik może być inny.</p></details>
+  <details><summary>Mam dwa monitory. Co z drugim?</summary><p>Paski 75 są tylko na głównym. Na drugim nie ma żadnego paska.</p></details>
+  <details id="licencja"><summary>Czy 75 jest darmowe i czy mogę je wysłać dalej?</summary><p>Tak, jest darmowe (freeware) i możesz używać go na swoich komputerach. Nie wolno go kopiować dla innych, rozpowszechniać, sprzedawać ani przerabiać, także z pomocą AI. Znajomym wyślij link do tej strony, nie plik. Pełny tekst jest w instalatorze.</p></details>
+  <details><summary>Jak zaktualizować?</summary><p>Pobierz nowy instalator i uruchom go na starej wersji. Ustawienia zostaną. 75 nie pobiera aktualizacji samo.</p></details>
+</section>
+</main>
+
+<footer class="stopka">
+  <div class="stopka-srodek">
+    <img src="obrazy/ludzik-hej.webp" width="360" height="728" loading="lazy" alt="">
+    <div>
+      <p class="stopka-duze">Otwórz tę stronę na komputerze z Windows 11.</p>
+      <a class="guzik" href="#pobierz">Przejdź do pobierania</a>
+      <p id="wydawca" hidden></p>
+      <p id="kontakt" hidden></p>
+      <p class="drobne">© 2026 75md. Wszelkie prawa zastrzeżone. Ta strona nie używa ciasteczek i nikogo nie śledzi. 75 nie jest produktem firmy Microsoft. Windows, Spotify i Discord to znaki ich właścicieli.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
