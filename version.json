@@ -1,13 +1,13 @@
 {
-    "wersja":  "1.0.0",
+    "wersja":  "1.1.0",
     "data":  "2026-12-17",
     "minSystem":  "Windows 11 (10.0.22000) x64",
     "pliki":  [
                   {
                       "wariant":  "User",
-                      "nazwa":  "75-Setup-User.exe",
-                      "rozmiar":  59008588,
-                      "sha256":  "8b2c1f691dd8e7452d701dc37146f9748d3a21b6bdcc01f4a744b459c2b76e5e",
+                      "nazwa":  "75-Setup-English-User.exe",
+                      "rozmiar":  59046333,
+                      "sha256":  "f04471700709546d2c8623a1b9ca55320ada3c3384fab34afccb6624cb832ac1",
                       "podpisany":  false
                   }
               ]
