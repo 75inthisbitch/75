@@ -1,0 +1,138 @@
+/* Kolory: czapka ludzika (grafit, żółty) i domyślny motyw 75 (pomarańcz, błękit) */
+:root{--noc:#0d0d10;--noc2:#17171d;--linia:#2c2c36;--jasny:#f4f2ec;--szary:#b3b1ac;--zolty:#f7b91c;--tusz:#14151f;--pom:#ff8a3c;
+--tytul:Bahnschrift,"DIN Alternate","Avenir Next Condensed","Roboto Condensed","Arial Narrow",system-ui,sans-serif;--bok:clamp(20px,5vw,64px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--noc);color:var(--jasny);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-wrap:break-word}
+img,svg{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure,pre{margin:0;padding:0}
+h1,h2,h3{font-family:var(--tytul);font-weight:700;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(32px,5.2vw,56px);letter-spacing:-.01em}
+h3{font-size:clamp(23px,2.6vw,32px)}
+p{max-width:60ch;text-wrap:pretty}
+a{color:inherit}
+section>h2{margin-bottom:32px}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #5ec8ff;outline-offset:3px;border-radius:6px}
+.start :focus-visible,.pobierz :focus-visible{outline-color:var(--tusz)}
+.drobne{font-size:15px;color:var(--szary)}
+.skok{position:absolute;left:8px;top:-60px;background:#fff;color:#000;padding:10px 14px;z-index:9}
+.skok:focus{top:8px}
+
+/* nagłówek = górny pasek 75 */
+.pasek{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;height:52px;padding:0 12px 0 14px;background:linear-gradient(#1b1b20,#0b0b0e);border-bottom:1px solid #6b3a1c}
+.znak{display:flex;padding:4px}.znak img{width:36px;height:36px}
+.pasek nav{display:none;gap:4px;margin-right:auto}
+.pasek a{text-decoration:none}
+.pasek nav a{padding:8px 14px;border-radius:18px;font-size:15px}
+.pasek nav a:hover{background:#2a2a31}
+.pasek-pobierz{margin-left:auto;padding:8px 18px;border-radius:20px;background:#2a2a31;font-weight:600;font-size:15px}
+.pasek-pobierz:hover{background:#3a3a43}
+
+.guzik{display:block;width:100%;padding:16px 26px;border:0;border-radius:14px;background:var(--tusz);color:#fff;font:700 20px/1.25 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;text-align:center;text-decoration:none;cursor:pointer;transition:transform .12s,background .12s}
+.guzik:hover{background:#2b2d40}.guzik:active{transform:scale(.98)}
+.guzik[aria-disabled=true]{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor;cursor:default;transform:none}
+
+/* pierwszy ekran */
+.start{position:relative;background:var(--zolty);color:var(--tusz)}
+.start-srodek{max-width:1240px;margin:auto;padding:18px var(--bok) 34px}
+.start-obraz{position:relative;width:min(330px,100%);height:244px;margin:0 auto 18px}
+.start-obraz .logo{position:absolute;left:0;top:8px;width:222px}
+.start-obraz .ludzik{position:absolute;right:0;bottom:0;width:122px}
+.start h1{font-size:clamp(33px,9.2vw,44px);letter-spacing:-.015em}
+.akcja{margin-top:20px}
+.pod-guzikiem{margin-top:12px;font-size:16px}
+.pod-guzikiem a{font-weight:600}
+.kopia{margin-top:12px}.kopia label{display:block;font-size:15px;margin-bottom:6px}
+.kopia input{width:100%;padding:12px;border:2px solid var(--tusz);border-radius:10px;background:#fff;color:#000;font:16px system-ui}
+.cicho:not(:empty){margin-top:8px;font-weight:600}
+.zacieki{position:absolute;left:0;top:calc(100% - 1px);width:100%;height:56px;fill:var(--zolty);pointer-events:none}
+
+.wstep,.funkcje,.instalacja,.pytania{max-width:1240px;margin:auto;padding:72px var(--bok)}
+.wstep{padding-top:112px}
+.wstep h2{margin-bottom:20px;max-width:18ch}
+.pasek-zrzut{margin-top:36px}
+.pasek-zrzut img{width:100%;height:auto;aspect-ratio:1325/126;object-fit:cover;object-position:right;border-radius:10px;border:1px solid var(--linia)}
+figcaption{margin-top:12px;font-size:15px;color:var(--szary)}
+
+.funkcje{padding-top:24px}
+.f{padding:44px 0;border-top:1px solid var(--linia);display:grid;gap:28px}
+.f div>*+*{margin-top:14px}
+.f>img{border-radius:20px;width:100%;box-shadow:0 0 0 1px #3a302a}
+.f-waska>img{width:min(100%,320px);margin:auto}
+.reszta,.motywy{padding:44px 0;border-top:1px solid var(--linia)}
+.reszta dl{margin-top:20px;display:grid;gap:22px}
+dt{font-weight:700;color:var(--zolty)}dd{max-width:52ch}
+.motywy{display:grid;gap:26px}
+.motywy p{margin-top:12px}
+.motywy ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.motywy li span{display:block;margin-top:8px;font-size:15px;color:var(--szary)}
+.motywy img{border-radius:12px}
+
+/* pobieranie */
+.pobierz{background:var(--zolty);color:var(--tusz)}
+.pobierz-srodek{max-width:1240px;margin:auto;padding:72px var(--bok)}
+.pobierz .drobne{color:#3a3010;margin-top:28px}
+.wydanie{margin-top:10px;font-size:18px}
+.pliki{margin-top:32px;display:grid;gap:36px}
+.plik p{margin:10px 0 18px}
+.plik h3 span{font:600 15px/1 "Segoe UI",system-ui,sans-serif;background:var(--tusz);color:var(--zolty);border-radius:6px;padding:5px 9px;vertical-align:middle;margin-left:6px;display:inline-block}
+.guzik-2{background:transparent;color:var(--tusz);box-shadow:inset 0 0 0 2px var(--tusz)}.guzik-2:hover{background:#ffd25e}
+.plik .nazwa{margin:12px 0 0;font-size:15px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.suma{margin-top:8px;font-size:14px}.suma span{font-weight:700}
+.suma code{display:block;overflow-wrap:anywhere;font:14px/1.5 Consolas,ui-monospace,Menlo,monospace;user-select:all;-webkit-user-select:all}
+
+.kroki{list-style:none;counter-reset:k;display:grid;gap:34px}
+.kroki li{counter-increment:k;position:relative;padding-left:58px;min-width:0}
+.kroki li:before{content:counter(k);position:absolute;left:0;top:-6px;font:700 46px/1 var(--tytul);color:var(--pom)}
+.kroki p{margin-top:10px}
+pre{margin-top:12px;overflow-x:auto;background:var(--noc2);border:1px solid var(--linia);border-radius:10px;padding:12px 14px;font:15px/1.5 Consolas,ui-monospace,Menlo,monospace}
+pre code{font:inherit}
+.uwaga{margin-top:48px;background:var(--jasny);color:var(--tusz);border-radius:18px;padding:26px 24px}
+.uwaga p{margin-top:12px;max-width:72ch}
+.powrot{margin-top:48px;display:grid;gap:36px}.powrot p{margin-top:12px}
+
+.pytania{padding-top:8px}
+details{border-top:1px solid var(--linia)}details:last-of-type{border-bottom:1px solid var(--linia)}
+summary{padding:18px 34px 18px 0;font-weight:600;font-size:18px;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:8px;top:24px;width:9px;height:9px;border:solid var(--zolty);border-width:0 3px 3px 0;transform:rotate(45deg)}
+details[open] summary:after{transform:rotate(225deg);top:29px}
+details p{padding:0 0 22px}
+
+.stopka{background:var(--noc2);overflow:hidden}
+.stopka-srodek{max-width:1240px;margin:auto;padding:40px var(--bok) 0;display:flex;flex-direction:column-reverse;gap:28px}
+.stopka img{width:150px;margin:0 auto -90px}
+.stopka .guzik{background:var(--zolty);color:var(--tusz);margin:18px 0 22px}.stopka .guzik:hover{background:#ffd25e}
+.stopka-duze{font:700 28px/1.15 var(--tytul)}
+.stopka p+p{margin-top:8px}
+.stopka .drobne{padding-bottom:32px}
+
+@media(min-width:620px){
+  .guzik{display:inline-block;width:auto;min-width:260px}
+  .pasek nav{display:flex}.pasek-pobierz{margin-left:0}
+  .stopka-srodek{flex-direction:row;align-items:center;padding-top:48px;gap:48px}.stopka img{margin:0 0 -110px;width:170px;flex:none}
+  .reszta dl{grid-template-columns:1fr 1fr;gap:28px 48px}
+}
+@media(min-width:900px){
+  body{font-size:18px}
+  .start-srodek{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:40px;padding-top:40px;padding-bottom:36px;min-height:min(680px,calc(100vh - 110px))}
+  .start-tekst{order:-1}.start h1{font-size:clamp(42px,4.2vw,60px);text-wrap:wrap}
+  .start-obraz{width:100%;max-width:560px;height:490px;margin:0 0 0 auto}.start-obraz .logo{width:68%}.start-obraz .ludzik{width:auto;height:480px}
+  .akcja{margin-top:32px}.zacieki{height:90px}
+  .wstep{padding-top:168px}
+  .pasek-zrzut img{aspect-ratio:2420/126}
+  .f{grid-template-columns:1fr 1.15fr;align-items:center;gap:72px;padding:72px 0}
+  .f>img{max-width:560px;margin:auto}.f-waska>img{width:340px}
+  .f:nth-of-type(even)>img{order:-1}
+  .motywy{grid-template-columns:1fr 1.6fr;align-items:center;gap:56px;padding:64px 0}
+  .pliki{grid-template-columns:1fr 1fr;gap:64px}
+  .kroki{grid-template-columns:repeat(3,1fr);gap:40px}.kroki li{padding:56px 0 0}.kroki li:before{top:0}
+  .uwaga{padding:36px 40px}
+  .powrot{grid-template-columns:1fr 1fr;gap:64px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .start-obraz .ludzik{animation:wejscie .7s cubic-bezier(.2,1.3,.4,1) both;transform-origin:50% 100%}
+  @keyframes wejscie{from{transform:translateY(16%) scale(.94)}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.guzik{transition:none}}
